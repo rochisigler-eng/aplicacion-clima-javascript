@@ -1,0 +1,41 @@
+body{
+    font-family: "Merriweather Sans", sans-serif;
+    background: linear-gradient(to bottom, #BBDEFB, #E3F2FD);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color: black;
+}
+
+.container{
+    max-width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 4px rgb(44, 44, 44);
+}
+
+h1{
+    color: black;
+}
+
+input[type="text"]{
+    padding: 10px;
+    font-size: 16px;
+    width: 70%;
+}
+
+button{
+    padding: 11px 20px;
+    font-size: 16px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#responseData{
+    margin-top: 20px;
+    font-size: 18px;
+}
